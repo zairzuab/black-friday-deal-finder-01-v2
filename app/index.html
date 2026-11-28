@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueDeal — Black Friday deals, verified live</title>
+<meta name="description" content="41 real Black Friday and Cyber Monday deals, each price-checked 29 Nov 2026 at a named store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div>
+      <p class="eyebrow">Black Friday &amp; Cyber Monday 2026</p>
+      <h1>TrueDeal</h1>
+      <p class="tagline">Real deals, checked live — no inflated “was” prices, no guesses.</p>
+    </div>
+    <div class="masthead-facts">
+      <p><strong id="deal-total">41</strong> deals checked</p>
+      <p>Checked <strong>29 Nov 2026</strong></p>
+      <p>Sales end 29–30 Nov — verify at the store before you buy</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="controls" aria-label="Find a deal">
+    <div class="control-row">
+      <label class="search-label">Search
+        <input id="search" type="search" placeholder="Try “AirPods”, “TV”, “Lego”…" autocomplete="off">
+      </label>
+      <label>Category
+        <select id="category">
+          <option value="">All categories</option>
+        </select>
+      </label>
+      <label>Store
+        <select id="store">
+          <option value="">All stores</option>
+        </select>
+      </label>
+      <label>Min. discount
+        <select id="min-discount">
+          <option value="0" selected>Any discount</option>
+          <option value="25">25% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+          <option value="60">60% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="verdict">Best verdict first</option>
+          <option value="discount">Biggest discount</option>
+          <option value="savings">Biggest saving ($)</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+        </select>
+      </label>
+      <button id="reset" type="button">Reset</button>
+    </div>
+    <p id="count-line" class="count-line" role="status"></p>
+    <div class="legend" aria-label="Verdict key">
+      <span class="badge badge-new">NEW LOW</span> lowest price reported this Black Friday
+      <span class="badge badge-strong">STRONG DEAL</span> big real saving
+      <span class="badge badge-routine">ROUTINE</span> small saving, or matched everywhere
+    </div>
+  </section>
+
+  <section id="compare" class="compare" aria-label="Same deal at more than one store">
+    <h2>Same deal, compared across stores</h2>
+    <p class="compare-note">Five products are on sale at two or more stores. The cheapest price is marked — the rest is what you would overpay.</p>
+    <div id="compare-list" class="compare-list"></div>
+  </section>
+
+  <section aria-label="Deals">
+    <div id="deals" class="deals"></div>
+    <div id="empty" class="empty" hidden>
+      <h2>No deals match that search</h2>
+      <p>Try a shorter word, a different category, or lower the minimum discount.</p>
+      <button id="empty-reset" type="button">Show all 41 deals</button>
+    </div>
+  </section>
+
+  <section class="method" aria-label="How the prices were checked">
+    <h2>How every price was checked</h2>
+    <p>Each deal was read on 29 Nov 2026 from a deals source that names the store — The Shortcut, 9to5Toys, TradingView / Benzinga, 2nd Shift, ComicBook, Bee Bulletin, BuyVia, 9to5Google or the Express Gazette — and the source is named on the card. The discount shown is computed from the sale and usual prices on the card, so it always adds up. “Usual price” is the store’s own list price; where a store quotes a comparison value instead of a past sale price, the card says so. Prices move fast on Black Friday weekend and stock runs out — open the store link and check the price at checkout before you pay.</p>
+  </section>
+</main>
+
+<footer>
+  <p>TrueDeal — an original deal finder built for Black Friday 2026. Not affiliated with Amazon, Best Buy, Walmart, Target, or any brand listed. All product names belong to their owners.</p>
+</footer>
+</body>
+</html>
